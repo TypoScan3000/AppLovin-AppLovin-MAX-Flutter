@@ -17,12 +17,12 @@
 @property (nonatomic, weak, readonly) ALSdk *sdk;
 
 /**
- * Returns a dictionay value of adInfo for the specified ad.
+ * Returns a dictionary value of adInfo for the specified ad.
  */
 - (NSDictionary<NSString *, id> *)adInfoForAd:(MAAd *)ad;
 
 /**
- * Returns a dictionay value of adLoadFailedInfo for the specified error.
+ * Returns a dictionary value of adLoadFailedInfo for the specified error.
  */
 - (NSDictionary<NSString *, id> *)adLoadFailedInfoForAdUnitIdentifier:(NSString *)adUnitIdentifier withError:(MAError *)error;
 
